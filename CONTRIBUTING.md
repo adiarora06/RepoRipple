@@ -16,7 +16,7 @@ and optional explanation layer.
 ## Set up the project
 
 RepoRipple supports Python 3.11 and newer. The commands below match the documented local workflow;
-CI runs the lint and test steps on Python 3.11, 3.12, and 3.13.
+CI runs the lint and test steps on Python 3.11, 3.12, 3.13, and 3.14.
 
 ```bash
 uv venv --python 3.12

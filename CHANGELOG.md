@@ -4,6 +4,20 @@ All notable changes to RepoRipple are documented here.
 
 ## Unreleased
 
+## 0.6.1 - 2026-12-03
+
+### Changed
+
+- The supported Python matrix now includes Python 3.14 alongside Python 3.11, 3.12, and 3.13,
+  with package metadata and CI kept in sync by a release-contract test.
+
+### Fixed
+
+- Single-file Markdown, JSON, and HTML output now creates missing parent directories and publishes
+  through a flushed, synchronized staging file followed by an atomic replacement.
+- Output failures now return a concise CLI error instead of a traceback, preserve an existing
+  report when replacement fails, and clean up staging files after unsuccessful writes.
+
 ## 0.6.0 - 2026-11-08
 
 ### Added

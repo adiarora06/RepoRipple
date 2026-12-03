@@ -20,6 +20,12 @@ def test_package_and_registry_versions_match():
     assert registry["packages"][0]["version"] == __version__
 
 
+def test_changelog_contains_the_current_release():
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+
+    assert f"## {__version__} - " in changelog
+
+
 def test_supported_python_versions_are_classified_and_tested():
     project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
     workflow = CI_WORKFLOW.read_text(encoding="utf-8")
